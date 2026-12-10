@@ -221,3 +221,8 @@ __marimo__/
 
 *.key
 *.crt
+*.pcap
+*.txt
+*.hc22000
+*.auth
+*.tsv
